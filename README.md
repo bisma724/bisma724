@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Bisma Parveen! 👋
 
-<!--
-**bisma724/bisma724** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BBA Student | Aspiring HR Professional
 
-Here are some ideas to get you started:
+### 👩‍💼 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing a Bachelor of Business Administration (BBA). I have a strong interest in Human Resource Management and understanding how organizations manage and develop their people.
+
+- 🌱 Learning about Human Resource Management
+- 💼 Interested in Talent Acquisition and Recruitment
+- 🤝 Interested in Employee Engagement and Employee Relations
+- 📚 Always eager to learn and develop new skills
+
+### 🎯 Areas of Interest
+
+- Human Resource Management
+- Recruitment & Selection
+- Employee Relations
+- Training & Development
+- Organizational Behavior
+
+### 🚀 My Goal
+
+My goal is to build a successful career in Human Resource Management and contribute to creating positive, productive, and supportive workplaces.
+
+### 💬 Thank You!
+
+Thanks for visiting my profile! 😊
